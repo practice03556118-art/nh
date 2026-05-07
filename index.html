@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile Accessories Store</title>
+<link rel="icon" type="image/png" href="/phone.png">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #1f2937;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+/* Sections */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+/* Products */
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.product img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.product h3 {
+    margin: 10px 0;
+}
+
+.product p {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+/* Contact */
+#contact p {
+    margin: 10px 0;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form input, form textarea {
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    padding: 10px 20px;
+    background-color: #1f2937;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #38bdf8;
+}
+
+/* Footer */
+footer {
+    background-color: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <h1>Elite Mobile Shop</h1>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Images</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#enquiry">Enquiry</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Home -->
+<section id="home" class="section">
+    <img src="/elite.png" alt="elite"> 
+    <h2>Welcome to Our Store</h2>
+    <p>Your one-stop shop for quality mobile accessories at affordable prices.</p>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+
+    <h2>About Us</h2>
+    <img src="/ne.png" alt="ne">
+    <img src="/ccc.png" alt="kkk">
+    <img src="/im.png" alt="ims">
+    <img src="/pn.png" alt="phn">
+    <img src="/mbn.png" alt="mbn">
+    <img src="/ol.png" alt=" mobb">
+    
+    <p>We provide high-quality mobile accessories like tempered glass, headphones, mobiles, pendrives, and phone covers.</p>
+</section>
+
+<!-- Products -->
+<section id="products" class="section">
+    <h2>Our Products</h2>
+
+    <div class="product-container">
+
+        <div class="product">
+            <img src="/temper.png" alt="Tempered Glass">
+            <h3>Tempered Glass</h3>
+            <p>₹199</p>
+        </div>
+
+        <div class="product">
+            <img src="/headphone.png" alt="Headphones">
+            <h3>Headphones</h3>
+            <p>₹999</p>
+        </div>
+
+        <div class="product">
+            <img src="/iphone.png" alt="Mobile">
+            <h3>Iphone</h3>
+            <p>₹90,999</p>
+        </div>
+
+        <div class="product">
+            <img src="/pendrive.png" alt="Pendrive">
+            <h3>Pendrive</h3>
+            <p>₹1099</p>
+        </div>
+
+        <div class="product">
+            <img src="/ph.png" alt="Phone Cover">
+            <h3>Phone Cover</h3>
+            <p>₹699</p>
+        </div>
+ <div class="product">
+            <img src="/REDMI.png" alt="Mobile">
+            <h3>Redmi note ultra</h3>
+            <p>₹97,599</p>
+        </div>
+         <div class="product">
+            <img src="/opo.png" alt="Mobile">
+            <h3>Oppo Reno ultra</h3>
+            <p>₹89,899</p>
+        </div>
+         <div class="product">
+            <img src="/oneplus.png" alt="Mobile">
+            <h3>Oneplus nord ce4</h3>
+            <p>₹99,599</p>
+        </div>
+
+
+
+
+
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>📱Website: Elite Mobiles</p>
+    <p>📍Location: Emg Nagar Madurai</p>
+    <p>✉️Email: support@mobileaccessories.com</p>
+    <p>📞Phone: +91 9876543210</p>
+</section>
+
+<!-- Enquiry -->
+<section id="enquiry" class="section">
+    <h2>Enquiry Form</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Elite Mobiles</p>
+</footer>
+
+</body>
+</html>
